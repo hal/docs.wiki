@@ -2,6 +2,13 @@
 
 Branch: https://github.com/hal/release-stream/tree/EAP_6.1.x
 
+### Plugins
+
+Plugin | Version | Branch
+--- | --- | ---
+Teiid | 1.1.x | git@github.com:teiid/teiid-web-console.git
+Switchyard | 1.0.x | ??
+
 ### Tracking Issue
 
 * https://issues.jboss.org/browse/WFLY-1474

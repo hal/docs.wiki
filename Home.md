@@ -13,7 +13,7 @@ The main building blocks.
 - [HAL Release Stream](https://github.com/hal/release-stream)
 - [UX Elements](http://heiko-braun.github.com/pages/as7/docs/ux.html)
 
-## Research & Development
+## What's cooking?
 Current activities around future enhancements.
 - [Wildfly 8 Support](https://issues.jboss.org/browse/WFLY)
 - [[Keymaker]]

@@ -1,6 +1,6 @@
 ## EAP 6.1.x Stream 
 
-Status: TBD
+Branch: https://github.com/hal/release-stream/tree/EAP_6.1.x
 
 ### Tracking Issue
 

@@ -6,17 +6,20 @@ HAL release do typically target different platforms:
 * AS: [JBoss Application Server 7](http://www.jboss.org/jbossas)
 * WF: [Wildfly Application Server](http://wildfly.org)  
 
+## Maintenance Branches and Compatibility
+Version | Target | Tag
+--- | --- | ---
+1.4.x | EAP 6.0.x | https://github.com/jbossas/console/tree/1.4.x
+1.5.x | EAP 6.1.x | https://github.com/hal/core/tree/1.5.x
+
+## Actual Releases
+
 Version | Target | Tag
 --- | --- | ---
 1.4.1.Final | AS 7.1.x | https://github.com/jbossas/console/tree/1.4.1.Final
 1.5.2.Final | EAP 6.1 | https://github.com/hal/core/tree/v.1.5.2.Final
 1.6.1.Final | WF 8.Alpha1 | https://github.com/hal/core/tree/1.6.1.Final
 
-## Maintenance Branches and Compatibility
-Version | Target | Tag
---- | --- | ---
-1.4.x | EAP 6.0.x | https://github.com/jbossas/console/tree/1.4.x
-1.5.x | EAP 6.1.x | https://github.com/hal/core/tree/1.5.x
 
 
 

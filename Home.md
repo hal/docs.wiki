@@ -6,12 +6,14 @@
 - [Releases](https://github.com/hal/docs/wiki/Releases)
 
 ## Core Components
+The main building blocks.
 
 - Core UI
 - HAL Release Stream
 - Wildfly 8 Support
 
 ## Research & Development
+Current activities around future enhancements.
 
 - KeyMaker
 - CORS

@@ -11,6 +11,7 @@ The main building blocks.
 
 - [Core UI](https://github.com/hal/core)
 - [HAL Release Stream](https://github.com/hal/release-stream)
+- [UX Elements](http://heiko-braun.github.com/pages/as7/docs/ux.html)
 
 ## Research & Development
 Current activities around future enhancements.

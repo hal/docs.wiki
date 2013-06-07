@@ -10,7 +10,7 @@ Project related information.
 The main building blocks.
 
 - [Core UI](https://github.com/hal/core)
-- [HAL Release Stream](https://github.com/hal/release-stream)
+- [HAL Release Stream](https://github.com/hal/docs/wiki/Release-Stream)
 - [Widget Library](https://github.com/hal/ballroom)
 - [UX Elements](http://heiko-braun.github.com/pages/as7/docs/ux.html)
 

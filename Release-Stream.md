@@ -1,8 +1,9 @@
 ## EAP 6.1.x Stream 
 
-Branch: https://github.com/hal/release-stream/tree/EAP_6.1.x
+* Based on Core Console 1.5.x
+* Branch: https://github.com/hal/release-stream/tree/EAP_6.1.x
 
-### Plugins
+### Extensions
 
 Plugin | Version | Branch
 --- | --- | ---

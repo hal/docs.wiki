@@ -1,4 +1,3 @@
-
 # Project
 
 - [Roadmap](https://issues.jboss.org/browse/WFLY/component/12317452#selectedTab=com.atlassian.jira.plugin.system.project%3Acomponent-roadmap-panel)
@@ -10,7 +9,7 @@
 
 # Community
 
-Discussions
+## Discussions
  
 We are using the Wildlfy mailing lists and/or IRC for discussions of technical matters, improvements, proposed patches, etc:
  

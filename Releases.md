@@ -1,4 +1,4 @@
-## Releases and AS target versions
+## Target Platform
  
 Version | Target | Tag
 --- | --- | ---

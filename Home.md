@@ -9,13 +9,12 @@ Project related information.
 ## Core Components
 The main building blocks.
 
-- Core UI
-- HAL Release Stream
-- Wildfly 8 Support
+- [Core UI](https://github.com/hal/core)
+- [HAL Release Stream](https://github.com/hal/release-stream)
 
 ## Research & Development
 Current activities around future enhancements.
-
+- Wildfly 8 Support
 - KeyMaker
 - CORS
 - [dmr.js](https://github.com/hal/dmr.js)

@@ -28,4 +28,9 @@ We are using the Wildlfy mailing lists and/or IRC for discussions of technical m
  
 - https://lists.jboss.org/mailman/listinfo/wildfly-dev
 - irc.freenode.net#wildfly-dev
+
+### Blogs
+
+* [Heiko](http://hbraun.info/category/jboss-as7/)
+* [Harald](http://hpehl.info)
  

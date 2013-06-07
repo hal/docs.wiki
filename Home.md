@@ -20,7 +20,7 @@ Current activities around future enhancements.
 - [[CORS]]
 - [dmr.js](https://github.com/hal/dmr.js)
 - [Useware Kernel](https://github.com/hal/docs/wiki/Useware)
-- Access Control
+- [Access Control](https://github.com/hal/docs/wiki/Access-Control)
 - NG-Plugins
 
 ## Community

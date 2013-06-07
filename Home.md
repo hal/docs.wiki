@@ -5,6 +5,20 @@
 - [Source Code](https://github.com/hal/core)
 - [Releases](https://github.com/hal/docs/wiki/Releases)
 
+## Core Components
+
+- Core UI
+- HAL Release Stream
+- Wildfly 8 Support
+
+## Research & Development
+
+- KeyMaker
+- CORS
+- dmr.js
+- Useware Kernel
+- Access Control
+- NG-Plugins
 
 ## Community
  

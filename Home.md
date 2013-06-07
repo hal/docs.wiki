@@ -19,6 +19,7 @@ Current activities around future enhancements.
 - [Wildfly 8 Updates](https://issues.jboss.org/browse/WFLY-1471)
 - [[Keymaker]]
 - [[CORS]]
+- [[Web Stores]]
 - [DMR.js](https://github.com/hal/dmr.js)
 - [DMR.dart](https://github.com/hal/dmr.dart)
 - [Useware Kernel](https://github.com/hal/docs/wiki/Useware)

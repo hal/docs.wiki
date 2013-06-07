@@ -1,4 +1,5 @@
 ## Project
+Project related information.
 
 - [Roadmap](https://issues.jboss.org/browse/WFLY/component/12317452#selectedTab=com.atlassian.jira.plugin.system.project%3Acomponent-roadmap-panel)
 - [Issue Tracking](https://issues.jboss.org/browse/WFLY/component/12317452)

@@ -1,4 +1,4 @@
-## Release Targets 
+## Target Platforms
 
 HAL release do typically target different platforms:
 
@@ -12,7 +12,7 @@ Version | Target | Tag
 1.5.2.Final | EAP 6.1 | https://github.com/hal/core/tree/v.1.5.2.Final
 1.6.1.Final | WF 8.Alpha1 | https://github.com/hal/core/tree/1.6.1.Final
 
-## Maintenance Branches
+## Maintenance Branches and Compatibility
 Version | Target | Tag
 --- | --- | ---
 1.4.x | EAP 6.0.x | https://github.com/jbossas/console/tree/1.4.x

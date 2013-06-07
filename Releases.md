@@ -1,5 +1,11 @@
 ## Release Targets 
- 
+
+HAL targets different target platforms:
+
+* EAP: JBoss Enterprise Application Platform
+* AS: JBoss Application Server 7
+* WF: Wildfly Application Server  
+
 Version | Target | Tag
 --- | --- | ---
 1.4.1.Final | AS 7.1.x | https://github.com/jbossas/console/tree/1.4.1.Final

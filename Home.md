@@ -2,7 +2,7 @@
 Project related information.
 
 - [Roadmap](https://issues.jboss.org/browse/WFLY/component/12317452#selectedTab=com.atlassian.jira.plugin.system.project%3Acomponent-roadmap-panel)
-- [Issue Tracking](https://issues.jboss.org/browse/WFLY/component/12317452)
+- [Issue Tracking](https://issues.jboss.org/browse/WFLY/component/12317452#selectedTab=com.atlassian.jira.plugin.system.project%3Acomponent-issues-panel)
 - [Source Code](https://github.com/hal/)
 - [Releases](https://github.com/hal/docs/wiki/Releases)
 
@@ -19,7 +19,8 @@ Current activities around future enhancements.
 - [Wildfly 8 Updates](https://issues.jboss.org/browse/WFLY-1471)
 - [[Keymaker]]
 - [[CORS]]
-- [dmr.js](https://github.com/hal/dmr.js)
+- [DMR.js](https://github.com/hal/dmr.js)
+- [DMR.dart](https://github.com/hal/dmr.dart)
 - [Useware Kernel](https://github.com/hal/docs/wiki/Useware)
 - [Access Control](https://github.com/hal/docs/wiki/Access-Control)
 - [NG-Plugins](https://github.com/hal/docs/wiki/NG-Plugins)
@@ -31,7 +32,7 @@ We are using the Wildlfy mailing lists and/or IRC for discussions of technical m
 - https://lists.jboss.org/mailman/listinfo/wildfly-dev
 - irc.freenode.net#wildfly-dev
 
-### Blogs
+## Blogs
 
 * [Heiko](http://hbraun.info/category/jboss-as7/)
 * [Harald](http://hpehl.info)

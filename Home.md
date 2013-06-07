@@ -19,7 +19,7 @@ Current activities around future enhancements.
 - [[Keymaker]]
 - [[CORS]]
 - [dmr.js](https://github.com/hal/dmr.js)
-- [Useware Kernel](https://github.com/hal/core/tree/master/gui/src/main/java/org/useware/kernel)
+- [Useware Kernel](https://github.com/hal/docs/wiki/Useware)
 - Access Control
 - NG-Plugins
 

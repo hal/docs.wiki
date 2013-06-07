@@ -7,7 +7,7 @@ Branch: https://github.com/hal/release-stream/tree/EAP_6.1.x
 Plugin | Version | Branch
 --- | --- | ---
 Teiid | 1.1.x | https://github.com/teiid/teiid-web-console (master)
-Switchyard | 1.0.x | ??
+Switchyard | 1.0.x | https://github.com/jboss-switchyard/console (master)
 
 ### Tracking Issue
 

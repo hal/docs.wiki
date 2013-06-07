@@ -15,7 +15,7 @@ The main building blocks.
 
 ## What's cooking?
 Current activities around future enhancements.
-- [Wildfly 8 Support](https://issues.jboss.org/browse/WFLY)
+- [Wildfly 8 Updates](https://issues.jboss.org/browse/WFLY-1471)
 - [[Keymaker]]
 - [[CORS]]
 - [dmr.js](https://github.com/hal/dmr.js)

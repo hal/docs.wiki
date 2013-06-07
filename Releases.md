@@ -2,9 +2,9 @@
 
 HAL targets different target platforms:
 
-* EAP: JBoss Enterprise Application Platform
-* AS: JBoss Application Server 7
-* WF: Wildfly Application Server  
+* EAP: [JBoss Enterprise Application Platform](http://www.redhat.com/products/jbossenterprisemiddleware/application-platform/)
+* AS: [JBoss Application Server 7](http://www.jboss.org/jbossas)
+* WF: [Wildfly Application Server](http://wildfly.org)  
 
 Version | Target | Tag
 --- | --- | ---

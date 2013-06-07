@@ -1,6 +1,6 @@
 ## Target Platforms
 
-HAL release do typically target different platforms:
+HAL does target three different platforms:
 
 * EAP: [JBoss Enterprise Application Platform](http://www.redhat.com/products/jbossenterprisemiddleware/application-platform/)
 * AS: [JBoss Application Server 7](http://www.jboss.org/jbossas)

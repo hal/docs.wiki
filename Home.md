@@ -14,7 +14,7 @@ The main building blocks.
 
 ## Research & Development
 Current activities around future enhancements.
-- Wildfly 8 Support
+- [Wildfly 8 Support](https://issues.jboss.org/browse/WFLY)
 - KeyMaker
 - CORS
 - [dmr.js](https://github.com/hal/dmr.js)

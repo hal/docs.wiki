@@ -21,7 +21,7 @@ Current activities around future enhancements.
 - [dmr.js](https://github.com/hal/dmr.js)
 - [Useware Kernel](https://github.com/hal/docs/wiki/Useware)
 - [Access Control](https://github.com/hal/docs/wiki/Access-Control)
-- NG-Plugins
+- [NG-Plugins](https://github.com/hal/docs/wiki/NG-Plugins)
 
 ## Community
  

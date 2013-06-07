@@ -11,6 +11,7 @@ The main building blocks.
 
 - [Core UI](https://github.com/hal/core)
 - [HAL Release Stream](https://github.com/hal/release-stream)
+- [Widget Library](https://github.com/hal/ballroom)
 - [UX Elements](http://heiko-braun.github.com/pages/as7/docs/ux.html)
 
 ## What's cooking?

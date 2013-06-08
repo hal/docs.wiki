@@ -15,14 +15,14 @@ are quite different. This comes into play when the first unauthorized request is
 login dialog:
 
     - Chrome prevents basic authentication from a different origin as a phishing attack. There’s a command line option 
-    to work around this, but that’s not an option for the described use case 
-    (see http://blog.chromium.org/2011/06/new-chromium-security-features-june.html for more information). 
+to work around this, but that’s not an option for the described use case 
+(see http://blog.chromium.org/2011/06/new-chromium-security-features-june.html for more information). 
 
     - Firefox currently supports the use cases as described above.
 
     - Safari won't show the login dialog. You can get around that by inserting a hidden `<iframe>` element linking to 
-    the protected url. This will trigger the authentication popup and once the user has authenticated, you can 
-    execute `XMLHttpRequests` as usual.
+the protected url. This will trigger the authentication popup and once the user has authenticated, you can execute 
+`XMLHttpRequests` as usual.
 
     - Internet Explorer somewhat support CORS in IE8 and IE9 using the XDomainRequest object (but has limitations).
 

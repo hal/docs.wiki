@@ -6,7 +6,7 @@ browsers local storage, so they will be available the next time the console is l
 
 Using this kind of setup brings us several advantages:
 
-- We can update the console independently from the rest of the AS code base
+- We can update the console independently from the rest of the WildFly code base
 - We can deploy the console to various (web)app stores like Firefox Marketplace or Chrome Web Store
 - We can have different console versions with different feature sets (nightly, beta, stable)
 - Using one console you can connect to different server instances running different setups (development, staging, production)
@@ -21,10 +21,8 @@ several ways to address this:
 - [Cross-Origin Resource Sharing](http://www.w3.org/TR/cors/) (CORS)
 
 CORS is the most appropriate way to deal with SOP restrictions. It is [supported](http://caniuse.com/#search=cors) by
-most browsers and easy to implement on the server side. 
-
-## Background Information
-- [Independent Console](http://hpehl.info/independent-jboss-admin-console.html)
+most browsers and easy to implement on the server side. For further information about CORS 
+see [this blog post](http://hpehl.info/independent-jboss-admin-console.html).
 
 ## Issues & Branches
 - Tracking Issue: https://issues.jboss.org/browse/WFLY-1014

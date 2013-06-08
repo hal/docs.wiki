@@ -1,3 +1,8 @@
+A HAL release stream begins when the commitment for a particular WildFly / EAP baseline and corresponding core model 
+and console version is being made. This typically happens at the time of an WildFly / EAP release or at least aligned 
+with it's roadmap. From this point on, any extension is locked to a particular core model and console version 
+that is compatible with the WildFly / EAP baseline.
+
 ## EAP 6.1.x Stream 
 
 * Based on Core Console 1.5.x

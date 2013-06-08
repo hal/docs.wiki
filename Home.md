@@ -10,15 +10,16 @@ Project related information.
 The main building blocks.
 
 - [Core UI](https://github.com/hal/core)
-- [HAL Release Stream](https://github.com/hal/docs/wiki/Release-Stream)
+- [HAL Release Stream](Release-Stream)
 - [Widget Library](https://github.com/hal/ballroom)
 - [UX Elements](http://heiko-braun.github.com/pages/as7/docs/ux.html)
+- [[Extensions]]
 
 ## What's cooking?
 Current activities around future enhancements.
 - [Wildfly 8 Updates](https://issues.jboss.org/browse/WFLY-1471)
-- [[Keymaker]]
 - [[CORS]]
+- [[Keymaker]]
 - [[Web Stores]]
 - [DMR.js](https://github.com/hal/dmr.js)
 - [DMR.dart](https://github.com/hal/dmr.dart)
@@ -27,14 +28,12 @@ Current activities around future enhancements.
 - [NG-Plugins](https://github.com/hal/docs/wiki/NG-Plugins)
 
 ## Community
- 
 We are using the Wildlfy mailing lists and/or IRC for discussions of technical matters, improvements, proposed patches, etc:
  
 - https://lists.jboss.org/mailman/listinfo/wildfly-dev
 - irc.freenode.net#wildfly-dev
 
 ## Blogs
-
-* [Heiko](http://hbraun.info/category/jboss-as7/)
-* [Harald](http://hpehl.info)
+- [Heiko](http://hbraun.info/category/jboss-as7/)
+- [Harald](http://hpehl.info)
  

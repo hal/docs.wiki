@@ -9,7 +9,7 @@ A HAL release stream begins when the commitment for a particular WildFly / EAP b
 
 Plugin | Version | Branch
 --- | --- | ---
-Teiid | 1.1.x | https://github.com/teiid/teiid-web-console (master)
+Teiid | 1.1.0.Final | https://github.com/teiid/teiid-web-console/tree/1.1.x (1.1.x)
 Switchyard | 1.0.x | https://github.com/jboss-switchyard/console (master)
 
 ### Tracking Issue

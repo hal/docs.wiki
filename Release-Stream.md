@@ -11,6 +11,7 @@ Plugin | Version | Branch
 --- | --- | ---
 Teiid | 1.1.0.Final | https://github.com/teiid/teiid-web-console/tree/1.1.x (1.1.x)
 Switchyard | 1.0.x | https://github.com/jboss-switchyard/console (master)
+PicketLink | 1.0.x | https://github.com/picketlink2/picketlink-console (TBD)
 
 ### Tracking Issue
 

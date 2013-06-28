@@ -13,6 +13,30 @@ Teiid | 1.1.0.Final | https://github.com/teiid/teiid-web-console/tree/1.1.x (1.1
 Switchyard | 1.0.x | https://github.com/jboss-switchyard/console (master)
 PicketLink | 1.0.x | https://github.com/picketlink2/picketlink-console (TBD)
 
+### Core Components
+
+Plugin | Version | Branch
+--- | --- | ---
+Teiid | 1.5.x | https://github.com/hal/core	
+"datasources"| "2.0.0"| https://github.com/hal/core
+"ee"| "2.0.0"| https://github.com/hal/core
+"ejb3"| "2.0.0"| https://github.com/hal/core
+"infinispan"| "2.0.0"| https://github.com/hal/core
+"jacorb"| "1.2.0"| https://github.com/hal/core	
+"jca"| "1.2.0"| https://github.com/hal/core	
+"jgroups"| "2.0.0"| https://github.com/hal/core	
+"jpa"| "1.2.0"| https://github.com/hal/core
+"logging"| "1.2.0"| https://github.com/hal/core
+"mail"| "1.2.0"| https://github.com/hal/core
+"messaging"| "2.0.0"| https://github.com/hal/core
+"modcluster"| "1.3.0"| https://github.com/hal/core
+"naming"| "2.0.0"| https://github.com/hal/core	
+"resource-adapters"| "1.2.0"| https://github.com/hal/core	
+"security"| "1.2.1"| https://github.com/hal/core
+"threads"| "1.1.0"| https://github.com/hal/core
+"transactions"| "1.2.0"| https://github.com/hal/core	
+"webservices"| "1.2.0"| https://github.com/hal/core
+
 ### Tracking Issue
 
 * https://issues.jboss.org/browse/WFLY-1474

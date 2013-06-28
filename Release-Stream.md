@@ -15,9 +15,8 @@ PicketLink | 1.0.x | https://github.com/picketlink2/picketlink-console (TBD)
 
 ### Core Components
 
-Plugin | Version | Branch
---- | --- | ---
-Teiid | 1.5.x | https://github.com/hal/core	
+Plugin | Model Version | Branch
+--- | --- | ---	
 "datasources"| "2.0.0"| https://github.com/hal/core
 "ee"| "2.0.0"| https://github.com/hal/core
 "ejb3"| "2.0.0"| https://github.com/hal/core

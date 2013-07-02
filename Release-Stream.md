@@ -3,7 +3,7 @@ A HAL release stream begins when the commitment for a particular WildFly / EAP b
 ## EAP 6.1.x Stream 
 
 * Based on Core Console 1.5.x
-* Branch: https://github.com/hal/release-stream/tree/EAP_6.1.x
+* Branch: https://github.com/hal/release-stream/tree/1.5.x
 
 ### Extensions
 

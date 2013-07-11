@@ -11,37 +11,3 @@ Extensions build against a particular core console version will be released thro
 1. Pick the matching branch
 2. Adjust the version number of your extension in `pom.xml`
 3. Send a pull request
-
-## EAP 6.1.x Stream 
-
-* Based on Core Console 1.5.x
-* Branch: https://github.com/hal/release-stream/tree/1.5.x
-
-### Extensions
-
-Plugin | Version | Branch
---- | --- | ---
-PicketLink | 1.0.3.CR1 | https://github.com/picketlink2/picketlink-console (master)
-Teiid | 1.1.0.Final | https://github.com/teiid/teiid-web-console/tree/1.1.x (1.1.x)
-Switchyard | 1.0.0.Final | https://github.com/jboss-switchyard/console (master)
-
-### Tracking Issue
-
-* https://issues.jboss.org/browse/WFLY-1474
-
-## Wildfly 8.0.x Stream 
-
-* Based on Core Console 1.6.x
-* Branch: https://github.com/hal/release-stream/tree/1.6.x
-
-### Extensions
-
-Plugin | Version | Branch
---- | --- | ---
-PicketLink | TBD | TBD
-Teiid | TBD | TBD
-Switchyard | TBD | TBD
-
-### Tracking Issue
-
-* https://issues.jboss.org/browse/WFLY-1476

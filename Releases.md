@@ -15,10 +15,15 @@ Version | Target | Branch
 
 ## Actual Releases
 
-Version | Target | Tag
---- | --- | ---
-1.4.1.Final | AS 7.1.x | https://github.com/jbossas/console/tree/1.4.1.Final
-1.5.2.Final | EAP 6.1.0 | https://github.com/hal/core/tree/v.1.5.2.Final
-1.5.4.Final | EAP 6.1.1 | https://github.com/hal/core/tree/1.5.4.Final
-1.6.1.Final | WF 8.0.0-Alpha2 | https://github.com/hal/core/tree/1.6.1.Final
+Version | Target | Tag | Tracking Issue
+--- | --- | --- | ---
+1.4.1.Final | AS 7.1.x | https://github.com/jbossas/console/tree/1.4.1.Final | n/a
+1.5.2.Final | EAP 6.1.0 | https://github.com/hal/core/tree/v.1.5.2.Final | n/a
+1.5.4.Final | EAP 6.1.1 | https://github.com/hal/core/tree/1.5.4.Final | https://issues.jboss.org/browse/WFLY-1534
+1.6.1.Final | WF 8.0.0-Alpha2 | https://github.com/hal/core/tree/1.6.1.Final | TBD
 
+## Planed Releases
+
+Version | Target | Tracking Issue
+--- | --- | ---
+1.5.5.Final | EAP 6.1.x | https://issues.jboss.org/browse/WFLY-1681

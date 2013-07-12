@@ -28,8 +28,9 @@ Version | Target | Tag | Tracking Issue
 1.5.4.Final | EAP 6.1.1 | https://github.com/hal/core/tree/1.5.4.Final | https://issues.jboss.org/browse/WFLY-1534
 1.6.1.Final | WF 8.0.0-Alpha2 | https://github.com/hal/core/tree/1.6.1.Final | TBD
 
-## Planed Releases
+## Planned Releases
 
 Version | Target | Tracking Issue
 --- | --- | ---
 1.5.4.1.Final | EAP 6.1.x | https://issues.jboss.org/browse/WFLY-1681
+1.6.3.Final | WF 8.0.x | https://issues.jboss.org/browse/WFLY-1683

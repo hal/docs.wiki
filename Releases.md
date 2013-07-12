@@ -6,6 +6,12 @@ HAL does target three different platforms:
 * AS: [JBoss Application Server 7](http://www.jboss.org/jbossas)
 * WF: [Wildfly Application Server](http://wildfly.org)  
 
+## Versioning Scheme
+
+The HAL release stream corresponds to a core console version:
+
+"Core" 1.5.3 corresponds to "HAL Release-Stream" 1.5.3.&lt;Patch Level&gt;
+
 ## Maintenance Branches and Compatibility
 Version | Target | Branch
 --- | --- | ---

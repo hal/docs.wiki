@@ -32,4 +32,4 @@ Version | Target | Tag | Tracking Issue
 
 Version | Target | Tracking Issue
 --- | --- | ---
-1.5.5.Final | EAP 6.1.x | https://issues.jboss.org/browse/WFLY-1681
+1.5.4.1.Final | EAP 6.1.x | https://issues.jboss.org/browse/WFLY-1681

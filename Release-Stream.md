@@ -13,7 +13,7 @@ HAL Release Stream | Core Management Console
 1.x | 1.5.x
 2.x | 2.x
 
-Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals and will be based on the latest core management console version.
+Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals.
 
 ## Streams
 

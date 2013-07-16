@@ -8,7 +8,6 @@
 * [[Release Stream|Release-Stream]]
     * [[EAP 6.1.x Stream|EAP-6.1.x-Stream]]
     * [[WildFly 8.0.x Stream|WildFly-8.0.x-Stream]]
-* [[Release Coordination|Release-Coordination]]
 
 ***
 

@@ -20,7 +20,7 @@ Not every version of the core management console results in a new version of the
 * [[1.x Stream|1.x-Stream]]
 * [[2.x Stream|2.x-Stream]]
 
-Prior to switch to the HAL release stream there were these core management console releases:
+Prior to the switch to the HAL release stream, these core management console versions were released:
 
 Core Console Version | Target | Tag
 --- | --- | ---

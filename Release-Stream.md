@@ -37,6 +37,7 @@ Not every version of the core management console results in a new version of the
 * [[3.x Stream|3.x-Stream]]
 
 Prior to switch to the HAL release stream there were these core management console releases:
+
 Core Console Version | Target | Tag
 --- | --- | ---
 1.4.1.Final | AS 7.1.x | https://github.com/jbossas/console/tree/1.4.1.Final

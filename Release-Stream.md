@@ -6,7 +6,7 @@ The HAL release stream is the "master" console based on a core management consol
 
 ## Versioning Scheme
 
-The HAL release stream corresponds to a core console version. Each minor version of the core console maps to a major version of the HAL release stream. Since the extension mechanism was introduced in core management console 1.5.x this is the baseline:
+The HAL release stream corresponds to a specific version of the core management console. Each minor version of the core management console maps to a major version of the HAL release stream. Since the extension mechanism was introduced in core management console 1.5.x, this version is the baseline for the HAL release stream:
 
 Core Management Console | HAL Release Stream
 --- | ---

@@ -8,7 +8,7 @@ HAL does target three different platforms:
 
 ## Versioning Scheme
 
-The HAL release stream corresponds to a core console version:
+The HAL release stream corresponds to a core console version. Each minor version of the core console maps to a major version of the HAL release stream. 
 
 "Core" 1.5.3 corresponds to "HAL Release-Stream" 1.5.3.&lt;Patch Level&gt;
 

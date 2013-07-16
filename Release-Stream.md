@@ -28,7 +28,7 @@ HAL Release Stream | Reason for new version
 2.4.2.Final | Bugfix in Teiid extension
 3.0.0.Final | Based on core management console 1.7.0.Final
 
-Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals.
+Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals and will be based on the latest core management console version.
 
 ## Streams
 

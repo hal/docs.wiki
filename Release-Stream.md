@@ -1,13 +1,33 @@
-A HAL release stream begins when the commitment for a particular WildFly / EAP baseline and corresponding core model and core console version is being made. This typically happens at the time of an WildFly / EAP release or at least aligned with it's roadmap. From this point on, any extension is locked to a particular core model and core console version that is compatible with the WildFly / EAP baseline. HAL reflects this version: 
+The HAL release stream is the "master" console based on a core management console plus all available extensions for that version. The extensions are realized as compile time addons that are pulled in as maven dependencies at build time. The release stream does target three different platforms:
 
-- Core Console 1.5.4.Final &rarr; HAL Release Stream 1.5.4.Final (branch "1.5.x")
-- Core Console 1.6.1.Final &rarr; HAL Release Stream 1.6.1.Final (branch "1.6.x")
-- ...
+* EAP: [JBoss Enterprise Application Platform](http://www.redhat.com/products/jbossenterprisemiddleware/application-platform/)
+* AS: [JBoss Application Server 7](http://www.jboss.org/jbossas)
+* WF: [Wildfly Application Server](http://wildfly.org)  
 
-As a rule of thumb there will be a branch in the release stream for every minor version number of the core console. The master branch of the release stream will refer to the most recent core console. The master branch is the only branch wehre snapshots are used. All other branches will use final versions whenever possible. 
+## Versioning Scheme
 
-Extensions build against a particular core console version will be released through the HAL release stream. HAL will be released on a 8 week cycle (time boxed). New core console release will be announced through the mailing list. Extension owners are encouraged to update their projects accordingly. If you  have any new extensions, or an updated version we expect you to send a pull request for the release-stream (hal/release-stream):
+The HAL release stream corresponds to a core console version. Each minor version of the core console maps to a major version of the HAL release stream. Since the extension mechanism was introduced in core management console 1.5.x this is the baseline:
 
-1. Pick the matching branch
-2. Adjust the version number of your extension in `pom.xml`
-3. Send a pull request
+Core Management Console | HAL Release Stream
+--- | ---
+1.5.x | 1.x
+1.6.x | 2.x
+1.7.x | 3.x
+1.8.x | 4.x
+... | ...
+
+Micro updates to the core management console result in minor updates in the HAL release stream. Micro updates in the HAL release stream are used for new extensions or updates to existing extensions:
+
+HAL Release Stream | Reason for new version
+--- | ---
+1.4.0.Final | Based on core management console 1.5.4.Final
+1.4.1.Final | Bugfix in PicketLink extension
+2.3.0.Final | Based on core management console 1.6.3.Final
+2.4.0.Final | Update core management console to 1.6.4.Final
+2.4.1.Final | New extension SwitchYard
+2.4.2.Final | Bugfix in Teiid extension
+3.0.0.Final | Based on core management console 1.7.0.Final
+
+Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals.
+
+## Streams

@@ -8,22 +8,10 @@ The HAL release stream is the "master" console based on a core management consol
 
 The HAL release stream corresponds to a specific version of the core management console. Each minor version of the core management console maps to a major version of the HAL release stream. Since the extension mechanism was introduced in core management console 1.5.x, this version is the baseline for the HAL release stream:
 
-Core Management Console | HAL Release Stream
+HAL Release Stream | Core Management Console
 --- | ---
-1.5.x | 1.x
-1.6.x | 2.x
-
-Micro updates to the core management console result in minor updates in the HAL release stream. Micro updates in the HAL release stream are used for new extensions or updates to existing extensions:
-
-HAL Release Stream | Reason for new version
---- | ---
-1.4.0.Final | Based on core management console 1.5.4.Final
-1.4.1.Final | Bugfix in PicketLink extension
-2.3.0.Final | Based on core management console 1.6.3.Final
-2.4.0.Final | Update core management console to 1.6.4.Final
-2.4.1.Final | New extension SwitchYard
-2.4.2.Final | Bugfix in Teiid extension
-3.0.0.Final | Based on core management console 1.7.0.Final
+1.x | 1.5.x
+2.x | 1.6.x
 
 Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals and will be based on the latest core management console version.
 
@@ -31,7 +19,6 @@ Not every version of the core management console results in a new version of the
 
 * [[1.x Stream|1.x-Stream]]
 * [[2.x Stream|2.x-Stream]]
-* [[3.x Stream|3.x-Stream]]
 
 Prior to switch to the HAL release stream there were these core management console releases:
 

@@ -31,3 +31,7 @@ HAL Release Stream | Reason for new version
 Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals.
 
 ## Streams
+
+* [[1.x Stream|1.x-Stream]]
+* [[2.x Stream|2.x-Stream]]
+* [[3.x Stream|3.x-Stream]]

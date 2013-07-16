@@ -12,9 +12,6 @@ Core Management Console | HAL Release Stream
 --- | ---
 1.5.x | 1.x
 1.6.x | 2.x
-1.7.x | 3.x
-1.8.x | 4.x
-... | ...
 
 Micro updates to the core management console result in minor updates in the HAL release stream. Micro updates in the HAL release stream are used for new extensions or updates to existing extensions:
 

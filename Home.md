@@ -32,7 +32,7 @@ Current activities around future enhancements.
 We are using the Wildlfy mailing lists and/or IRC for discussions of technical matters, improvements, proposed patches, etc:
  
 - https://lists.jboss.org/mailman/listinfo/wildfly-dev
-- irc.freenode.net#wildfly-dev
+- irc.freenode.net#wildfly-management
 
 ## Blogs
 - [Heiko](http://hbraun.info/category/jboss-as7/)

@@ -11,4 +11,4 @@
 
 ***
 
-Questions? Ping us on IRC: irc.freenode.net#wildfly-dev
+Questions? Ping us on IRC: irc.freenode.net#wildfly-management

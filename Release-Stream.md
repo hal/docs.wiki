@@ -15,10 +15,10 @@ HAL Release Stream | Core Management Console
 
 Not every version of the core management console results in a new version of the HAL release stream. The HAL release stream will be published at regular intervals.
 
-## Streams
+## Streams / Targets
 
-* [[1.x Stream|1.x-Stream]]
-* [[2.x Stream|2.x-Stream]]
+* [[1.x Stream|1.x-Stream]] / EAP 6.1.x
+* [[2.x Stream|2.x-Stream]] / Wildfly 8.0x
 
 Prior to the switch to the HAL release stream, these core management console versions were released:
 

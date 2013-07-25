@@ -11,4 +11,4 @@
 
 ***
 
-Questions? Ping us on IRC: irc.freenode.net#wildfly-management
+<b>Questions?</b> Ping us on IRC: irc.freenode.net#wildfly-management

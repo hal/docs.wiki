@@ -1,5 +1,3 @@
-# Framework & Extensions
-
 ## Framework
 
 The console builds on the GWTP framework and inherits most it's features and framework services. 

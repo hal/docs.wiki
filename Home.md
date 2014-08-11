@@ -5,8 +5,8 @@ To simplify the distribution of extensions across products, HAL provides a relea
 ## Project
 Project related information.
 
-- [Roadmap](https://issues.jboss.org/browse/WFLY/component/12317452#selectedTab=com.atlassian.jira.plugin.system.project%3Acomponent-roadmap-panel)
-- [Issue Tracking](https://issues.jboss.org/browse/WFLY/component/12317452#selectedTab=com.atlassian.jira.plugin.system.project%3Acomponent-issues-panel)
+- [Roadmap](https://issues.jboss.org/browse/HAL/?selectedTab=com.atlassian.jira.jira-projects-plugin:roadmap-panel)
+- [Issue Tracking](https://issues.jboss.org/browse/HAL/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel)
 - [Source Code](https://github.com/hal/)
 
 ## Core Components

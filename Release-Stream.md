@@ -17,8 +17,8 @@ Not every version of the core management console results in a new version of the
 
 ## Streams / Targets
 
-* [[1.x Stream|1.x-Stream]] / EAP 6.1.x
-* [[2.x Stream|2.x-Stream]] / EAP 6.2.x & Wildfly 8.0.x
+* [[1.x Stream|1.x-Stream]] / EAP 6.1
+* [[2.x Stream|2.x-Stream]] / EAP 6.2, 6.3, 6.4 & Wildfly 8.x, 9.x
 
 Prior to the switch to the HAL release stream, these core management console versions were released:
 

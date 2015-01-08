@@ -1,4 +1,5 @@
 ## Maintenance
+
 HAL | Target | Branch
 --- | --- | ---
 2.0.x | EAP 6.2.x | Tag https://github.com/hal/core/tree/2.0.6.Final

@@ -5,7 +5,7 @@ HAL | Target | Branch
 2.1.x | - | -
 2.2.x, 2.3.x | EAP 6.3.x |	https://github.com/hal/core/tree/2.3.x
 2.4.x | (EAP 6.4 development) | -
-2.5.x	| EAP 6.4.x |	TODO
+2.5.x	| EAP 6.4.x |	https://github.com/hal/core/tree/2.5.x
 
 ## Releases
 

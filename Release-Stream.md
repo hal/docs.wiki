@@ -18,13 +18,4 @@ Not every version of the core management console results in a new version of the
 ## Streams / Targets
 
 * [[1.x Stream|1.x-Stream]] / EAP 6.1
-* [[2.x Stream|2.x-Stream]] / EAP 6.2, 6.3, 6.4 & Wildfly 8.x, 9.x
-
-Prior to the switch to the HAL release stream, these core management console versions were released:
-
-Core Console Version | Target | Tag
---- | --- | ---
-1.4.1.Final | AS 7.1.x | https://github.com/jbossas/console/tree/1.4.1.Final
-1.5.2.Final | EAP 6.1.0 | https://github.com/hal/core/tree/v.1.5.2.Final
-2.2.x, 2.3.x | EAP 6.3.x | https://github.com/hal/core/tree/2.3.x
-2.5.x | EAP 6.4.x | TODO
+* [[2.x Stream|Releases]] / EAP 6.2, 6.3, 6.4 & Wildfly 8.x, 9.x

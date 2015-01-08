@@ -18,18 +18,6 @@ The main building blocks.
 - [UX Elements](http://heiko-braun.github.com/pages/as7/docs/ux.html)
 - [[Extensions]]
 
-## What's cooking?
-Current activities around future enhancements.
-- [Wildfly 8 Updates](https://issues.jboss.org/browse/WFLY-1471)
-- [[CORS]]
-- [[Keymaker]]
-- [[Web Stores]]
-- [DMR.js](https://github.com/hal/dmr.js)
-- [DMR.dart](https://github.com/hal/dmr.dart)
-- [Useware Kernel](https://github.com/hal/docs/wiki/Useware)
-- [Access Control](https://github.com/hal/docs/wiki/Access-Control)
-- [NG-Plugins](https://github.com/hal/docs/wiki/NG-Plugins)
-
 ## Community
 We are using the Wildlfy mailing lists and/or IRC for discussions of technical matters, improvements, proposed patches, etc:
  

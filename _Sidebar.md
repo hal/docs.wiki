@@ -5,9 +5,9 @@
 
 ***
 
-* [[Release Stream|Release-Stream]]
-    * [[1.x Stream|1.x-Stream]]
-    * [[Releases|Releases]]
+* [[Current Releases|Releases]]
+* [[1.x Stream|1.x-Stream]]
+    
 
 ***
 

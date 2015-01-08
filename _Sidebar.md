@@ -7,7 +7,7 @@
 
 * [[Release Stream|Release-Stream]]
     * [[1.x Stream|1.x-Stream]]
-    * [[2.x Stream|2.x-Stream]]
+    * [[Releases|Releases]]
 
 ***
 

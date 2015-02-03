@@ -11,7 +11,7 @@ HAL | Target | Branch
 
 ## Releases
 
-HAL | Core Console | Target | Issue | Status
+HAL | Core Console | Target | Issue | Released
 --- | --- | --- | ---| --- | ---
 [2.0.6.Final](https://github.com/hal/release-stream/tree/2.0.6.Final) | [2.0.6.Final](https://github.com/hal/core/tree/2.0.6.Final) | EAP 6.2.0.GA | [HAL-291](https://issues.jboss.org/browse/HAL-291) | &#10003;
 [2.1.1.Final](https://github.com/hal/release-stream/tree/2.1.1.Final) | [2.1.1.Final](https://github.com/hal/core/tree/2.1.1.Final) | WildFly 8.0.0.Final | [HAL-346](https://issues.jboss.org/browse/HAL-346) | &#10003;
@@ -19,3 +19,4 @@ HAL | Core Console | Target | Issue | Status
 [2.2.8.Final](https://github.com/hal/release-stream/tree/2.2.8.Final) | [2.2.8.Final](https://github.com/hal/core/tree/2.2.8.Final) | EAP 6.3.0.GA | [WFLY-3437](https://issues.jboss.org/browse/WFLY-3437), [BZ1104216](https://bugzilla.redhat.com/show_bug.cgi?id=1104216) | &#10003;
 [2.2.10.Final](https://github.com/hal/release-stream/tree/2.2.10.Final) | [2.2.10.Final](https://github.com/hal/core/tree/2.2.10.Final) | EAP 6.3.1 (CP01) | [1128755](https://bugzilla.redhat.com/show_bug.cgi?id=1128755) | &#10003;
 [2.4.9.Final](https://github.com/hal/release-stream/tree/2.4.9.Final) | [2.4.9.Final](https://github.com/hal/core/tree/2.4.9.Final) | WildFly 8.2.0.Final | [WFLY-4107](https://issues.jboss.org/browse/WFLY-4107) | &#10003;
+2.6.0.Final | 2.6.0.Final | Wildfly 9.0.x | | 
